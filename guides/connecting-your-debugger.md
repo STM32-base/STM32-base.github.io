@@ -70,7 +70,7 @@ There are a few different debuggers that can be used.
 
 ### Official ST-LINK/V2
 
-The [official ST-LINK/V2](https://www.st.com/en/development-tools/st-link-v2.htm) is a debugger manufactured by ST Microelectronics and can be bought at any major electronics distributor. In addition to the standard ST-LINK/V2, ST offers a ST-LINK/V2-ISOL variant which features digital isolation between the PC and target board. This isolation withstands voltages up to 1000V<sub>rms</sub>.
+The [official ST-LINK/V2](https://www.st.com/en/development-tools/st-link-v2.html) is a debugger manufactured by ST Microelectronics and can be bought at any major electronics distributor. In addition to the standard ST-LINK/V2, ST offers a ST-LINK/V2-ISOL variant which features digital isolation between the PC and target board. This isolation withstands voltages up to 1000V<sub>rms</sub>.
 
 This debugger has a 20-pin IDC conenctor for connecting to target boards. The pinout of this connector can be found below.
 
